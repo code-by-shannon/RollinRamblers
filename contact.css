@@ -6,8 +6,6 @@ body{
     background-color: var(--burnt-orange);
     color:var(--dusty-turquoise);
     text-align: center;
-    max-width:500px;
-    margin:0 auto;
 
     position:relative;
     z-index: 1;
@@ -33,14 +31,10 @@ body:before{
     background-position: right top;
 }
 
-.navbar-links ul {
-    display: block;
-    padding: 0;
-    margin: 5rem auto;
-    list-style: none;
-    background-color: transparent;
+.contact-content {
+    max-width: 500px;
+    margin: 0 auto;
 }
-
 
 hr{
     background-color:var(--brown);
@@ -216,7 +210,7 @@ button {
 /* 1250 and below */
 @media screen and (max-width: 1250px) {
     /* Styles for medium-to-large screens go here */
-    body{
+    .contact-content{
         max-width: 800px;
     }
 
@@ -234,7 +228,7 @@ button {
 
 @media screen and (max-width: 839px) {
    
-    body{
+    .contact-content{
         width:100%;
     }
 

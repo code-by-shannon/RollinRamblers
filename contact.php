@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <?php include 'head.php'; ?>
-<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="contact.css?v=20261230">
 <body>
 <!-- HEADER -->
 <?php include 'header.php'; ?>
     
+<main class="contact-content">
 <!-- CONTACT FORM -->
 <h1>Contact Form</h1>
   <hr>
@@ -57,7 +58,8 @@
     
 
    <!-- FOOTER - SOCIAL MEDIA ICONS-->
-   <?php include 'footer.php'; ?>
+</main>
+<?php include 'footer.php'; ?>
 
 
     <script>

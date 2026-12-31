@@ -4,15 +4,13 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="base.css">
     <link rel="stylesheet" href="shows.css">
     <title>Ramblin' Shows</title>
 </head>
 <body>
-   <!-- <div class="header">
-        <img src = "imgs/favicon.png" id = "gigpic">
-        <h2>Rollin Ramblers Gigs Archive</h2>
-        <img src = "imgs/favicon.png" id = "gigpic">
-    </div> -->
+    <?php include 'header.php'; ?>
 
     <h1>Rollin Ramblers Shows Archive</h1>
         
@@ -24,9 +22,69 @@
         </tr>
         <!--GIGS-->
         <tr>
+            <td>12/27/26</td>
+            <td>Rollin' Ramblers Show</td>
+            <td>H Mart, Westminster, CA</td>
+        </tr>
+        <tr>
+            <td>12/13/26</td>
+            <td>Rollin' Ramblers Show</td>
+            <td>H Mart, Westminster, CA</td>
+        </tr>
+        <tr>
+            <td>12/12/26</td>
+            <td>Rollin' Ramblers Show</td>
+            <td>Mother's Tavern, Sunset Beach, CA</td>
+        </tr>
+        <tr>
+            <td>12/11/26</td>
+            <td>Rollin' Ramblers Show</td>
+            <td>Rush Bar and Grill, Lake Forest, CA</td>
+        </tr>
+        <tr>
+            <td>11/28/26</td>
+            <td>Rollin' Ramblers Show</td>
+            <td>H Mart, Westminster, CA</td>
+        </tr>
+        <tr>
+            <td>10/17/26</td>
+            <td>Rollin' Ramblers Show</td>
+            <td>Big Shots, 23512 El Toro Road, Lake Forest, CA</td>
+        </tr>
+        <tr>
+            <td>9/19/26</td>
+            <td>Rollin' Ramblers Show</td>
+            <td>Mother's Tavern, Sunset Beach, CA</td>
+        </tr>
+        <tr>
+            <td>7/25/26</td>
+            <td>Kelly's 50th Birthday</td>
+            <td>Private Party, San Dimas, CA</td>
+        </tr>
+        <tr>
+            <td>6/13/26</td>
+            <td>Car Show</td>
+            <td>Route 66, Classic Grill, Santa Clarita, CA</td>
+        </tr>
+        <tr>
+            <td>5/22/26</td>
+            <td>Rollin' Ramblers Show</td>
+            <td>Roar Room, Glendale CA</td>
+        </tr>
+        <tr>
+            <td>5/03/26</td>
+            <td>Rollin' Ramblers Show</td>
+            <td>The Echo, Los Angeles, CA</td>
+        </tr>
+        <tr>
+            <td>05/02/26</td>
+            <td>Rollin' Ramblers Show</td>
+            <td>Canyon Inn, Yorba Linda, CA</td>
+        </tr>
+        <tr>
             <td>4/11/26</td>
             <td>Rollin' Ramblers Show</td>
-            <td>Mothers, Sunset Beach, CA</td>
+            <td>Mother's Tavern, Sunset Beach, CA</td>
         </tr>
         <tr>
             <td>4/11/26</td>
@@ -66,7 +124,7 @@
         <tr>
             <td>11/8/25</td>
             <td>Rollin' Ramblers Show</td>
-            <td>Mothers, Sunset Beach, CA</td>
+            <td>Mother's Tavern, Sunset Beach, CA</td>
         </tr>
         <tr>
             <td>11/8/25</td>
@@ -86,7 +144,7 @@
         <tr>
             <td>9/28/25</td>
             <td>Rollin' Ramblers Show</td>
-            <td>Mothers, Sunset Beach, CA</td>
+            <td>Mother's Tavern, Sunset Beach, CA</td>
         </tr>
         <tr>
             <td>9/27/25</td>
@@ -122,6 +180,11 @@
             <td>6/13/25</td>
             <td>Rollin' Ramblers Show</td>
             <td>Mother's Tavern, Sunset Beach, CA</td>
+        </tr>
+        <tr>
+            <td>6/13/25</td>
+            <td>Private Party</td>
+            <td>???</td>
         </tr>
         <tr>
             <td>5/18/25</td>
